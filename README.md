@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>22,936</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>22,578</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 08:17 UTC</sub>
+<sub>Snapshot 2026-11-29 12:18 UTC</sub>
 
 </div>
 
@@ -50,17 +50,18 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 
 ## Open jobs
 
-**22,936 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 08:17 UTC.** Apply links go to the employer's career page or hiring system.
+**22,578 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 12:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| SW: Regional CDL-A Driver – $270 Unload Pay Per Load/ Dollar Tree | 4th Day Trucking | Opelika, AL |  | 2026-11-29 | [Apply](https://4th-day-trucking.breezy.hr/p/0774d07bb44a-sw-regional-cdl-a-driver-270-unload-pay-per-load-dollar-tree) |
 | Local CDL A Truck Driver – Home Daily | 4th Day Trucking | Wilmington, MD |  | 2026-11-29 | [Apply](https://4th-day-trucking.breezy.hr/p/c27dddbb24e0-local-cdl-a-truck-driver-home-daily) |
 | Home Daily Truck Driver Job, Apply Today | 4th Day Trucking | Spotsylvania, VA |  | 2026-11-29 | [Apply](https://4th-day-trucking.breezy.hr/p/6a764513c43a-home-daily-truck-driver-job-apply-today) |
-| CR: Regional CDL-A Truck Driver – $1,900 Average Weekly Pay | 4th Day Trucking | Pueblo, CO |  | 2026-11-29 | [Apply](https://4th-day-trucking.breezy.hr/p/dd2191d81deb-cr-regional-cdl-a-truck-driver-1-900-average-weekly-pay) |
 | Delivery Driver(7150-East Valley) | Domino's | Spokane Valley, WA, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164136409) |
 | Delivery Driver(7143-Deer Park) | Domino's | Deer Park, WA, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164136499) |
 | Delivery Driver(7068-Liberty Lake) | Domino's | Liberty Lake, WA, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164136549) |
+| 2nd Shift Warehouse Cycle Counter | Rheem | Randleman, NC, United States |  | 2026-11-28 | [Apply](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4570) |
 | Warehouse Administrator DISA | Infinisource Consulting Solutions | Fort Meade, MD |  | 2026-11-28 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4044208) |
 | Full time Federal Warehouse Administrator DISA (must have secret clearance) | Infinisource Consulting Solutions | Fort Meade, MD |  | 2026-11-28 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4043680) |
 | Store Driver | advanceauto | 4675 Nelson Brogdon Blvd, Sugar Hill, GA 30518 |  | 2026-11-28 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/4675-Nelson-Brogdon-Blvd-Sugar-Hill-GA-30518/Store-Driver_R-0620962) |
@@ -74,6 +75,8 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Shipping Handler, Pharmacy Warehouse | CVS Health | IL - Mount Prospect |  | 2026-11-28 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Mount-Prospect/Shipping-Handler--Pharmacy-Warehouse_R1067296) |
 | courier 1 | Labcorp | Tucson AZ |  | 2026-11-28 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Tucson-AZ/courier-1_2639144) |
 | Route Coordinator/Dispatcher | Labcorp | Phoenix AZ |  | 2026-11-28 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Phoenix-AZ/Route-Coordinator-Dispatcher_2639287) |
+| Warehouse Supervisor - Inbound | Readerlink Distribution Services | Ogden, UT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/rdscareers/job/o4v9Bfw3) |
+| Local CDL A Driver - (Bulk) - Oakland, KY - OFF Wed/Sun | C C CLARK INC | Oakland, KY |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695377) |
 | Warehouse Operator Trainee | Riverence Holdings LLC | BUHL, ID |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695762) |
 | Warehouse Specialist-Crater and Pallet Builder | Priority Worldwide Services | Hanover, MD |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695804) |
 | Pump Truck Driver/Operator ( CDL A/B) Night Shift | Wind River Environmental LLC | Stanley, NC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695590) |
@@ -98,6 +101,8 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Warehouse Operator II | hellmann | Houston |  | 2026-11-26 | [Apply](https://hellmann.wd103.myworkdayjobs.com/en-US/hellmannexternaljobs/job/Houston/Warehouse-Operator-II_R20267427) |
 | Sterilization Shipping Coodinator | bdx | USA GA - Madison |  | 2026-11-26 | [Apply](https://bdx.wd1.myworkdayjobs.com/en-US/external_career_site_usa/job/USA-GA---Madison/Sterilization-Shipping-Coodinator_R-560529) |
 | Transportation Driver | pacs |  |  | 2026-11-26 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/San-Antonio-West-Nursing-and-Rehabilitation/Transportation-Driver_JR191319) |
+| Warehouse Associate - 1st Shift | Pella Windows and Doors by Gunton Corporation | Bedford Heights, OH |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694675) |
+| Warehouse Operator / Weekend | Gehl Foods LLC | Germantown, WI |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690464) |
 | Driver | United Ag & Turf, NE | South Royalton, VT |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692013) |
 | Driver | United Ag & Turf, NE | Greenwich, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691785) |
 | Warehouse Worker | Hawkins Inc | Minneapolis, MN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693336) |
@@ -133,6 +138,7 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Shipping Lot Material Handler | Harper Industries, Inc. | Harper, KS |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3392315) |
 | Delivery Driver - 2222 N State St. Greenfield, IN (626) | Big Red Liquors | Greenfield, IN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681730) |
 | CDL Fuel Truck Driver – Data Center Construction Project | DELTA360 | TX |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694857) |
+| Warehouse Worker | ADP employer 2372aae0 | Fort McDowell, AZ, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2372aae0-1ac2-439d-9ccc-3966a4b5b073&ccId=19000101_000001&jobId=960634&lang=en_US&source=CC2) |
 | Flatbed Driver | RAS Logistics Inc | East Syracuse, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693502) |
 | Flatbed Driver | RAS Logistics Inc | Painted Post, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693538) |
 | Flatbed Driver | RAS Logistics Inc | Buffalo, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693580) |
@@ -145,13 +151,14 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | 2nd shift Warehouse Worker | Planet Aid Inc | Oakwood Village, OH |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693232) |
 | Warehouse / Box Truck Driver - Non CDL | Planet Aid Inc | Huntingdon Valley, PA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693238) |
 | Driver - CA Class B License | The Variel of Woodland Hills | Woodland Hills, CA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694161) |
+| Home Delivery Driver | momsmeals | Minneapolis, MN |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/ebdede33-2854-4a66-89f0-25d1b79dc982) |
+| Home Delivery Driver | momsmeals | Napoleon, OH |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/904a4c44-87b0-4bb6-9ce7-1971fc8befbc) |
 | Transportation Logistics Assistant | Pilgrim's | Greeley, CO, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/pilgrims/job/ong9Bfw7) |
 | SHIPPING SUPERVISOR- 3RD SHIFT | JBS USA | Plainwell, MI, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/pilgrims/job/oHb9Bfwm) |
 | Warehouse Position | Nellis Auction New Jersey LLC | Delran, NJ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694315) |
 | Experienced CDL-A Driver – Small Company Opportunity | ASB Freight Co. | Atlanta, GA |  | 2026-11-25 | [Apply](https://asb-freight-co.breezy.hr/p/3cc4bf4602bf-experienced-cdl-a-driver-small-company-opportunity) |
 | CDL-A Regional Reefer Driver – Dedicated Account – Home Weekly | ASB Freight Co. | Grand Junction, CO |  | 2026-11-25 | [Apply](https://asb-freight-co.breezy.hr/p/6da62a6871cf-cdl-a-regional-reefer-driver-dedicated-account-home-weekly) |
 | CDL-A Company Truck Driver – Small Carrier Opportunity | ASB Freight Co. | Kansas City, MO |  | 2026-11-25 | [Apply](https://asb-freight-co.breezy.hr/p/b6bdf929bd2a-cdl-a-company-truck-driver-small-carrier-opportunity) |
-| Warehouse Operations Supervisor - 1st Shift | disher | Lockbourne, Ohio |  | 2026-11-25 | [Apply](https://jobs.lever.co/disher/71d4e826-e6a1-420f-8fdc-fa600b543937) |
 | Driver Regional | VeoliaEnvironnementSA | Port Arthur, TX, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163767139) |
 | Parts Driver Audi Nashville | SonicAutomotive | Brentwood, TN, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/SonicAutomotive/744000163764239) |
 | Box Truck Delivery Driver | CornerstoneBuildingBrandsCareers | Nampa, ID, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017099156) |
@@ -186,7 +193,6 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Branch Driver I | REXEL | Seattle, WA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000163734839) |
 | Warehouse Route Driver | REXEL | Denver, CO, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000163750559) |
 | Warehouse Loader (Part Time) | RedBull | Louisville, KY, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163756200) |
-| Warehouse Supervisor | nordicnaturals | Watsonville, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/nordicnaturals/jobs/4524083009) |
 | Warehouse Logistics Team Lead | nebius | Pennsylvania, United States |  | 2026-11-25 | [Apply](https://careers.nebius.com/?gh_jid=5019636101) |
 | Warehouse Supervisor | PS Logistics | Roanoke, VA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/PSLogistics/744000163739699) |
 | Warehouse Driver - Tacoma | icee | Tacoma, Washington |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/icee/jobs/5494499008) |
@@ -199,12 +205,6 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Delivery Driver/Warehouse | Bosch-HomeComfort | Savannah, GA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/Bosch-HomeComfort/744000163737709) |
 | Junk Route Sales Driver | 1800gotjunk | Austin, Texas |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/1800gotjunk/jobs/4523936009) |
 | Field Operations Dispatcher | canalbarge | Sulphur, LA |  | 2026-11-25 | [Apply](https://canalbarge.wd5.myworkdayjobs.com/en-US/cbc/job/Sulphur-LA/Field-Operations-Dispatcher_R830-2) |
-| Truck Driver | allianceground | Orlando, FL |  | 2026-11-25 | [Apply](https://allianceground.wd1.myworkdayjobs.com/en-US/agi_careers/job/Orlando-FL/Truck-Driver_R-112675) |
-| Dispatcher | werner | Anderson, SC - LOC169 |  | 2026-11-25 | [Apply](https://werner.wd501.myworkdayjobs.com/en-US/werner/job/Anderson-SC---LOC169/Dispatcher_JR23914) |
-| Warehouse Associate | werner | Suwanee, GA |  | 2026-11-25 | [Apply](https://werner.wd501.myworkdayjobs.com/en-US/werner/job/Suwanee-GA/Warehouse-Associate_JR23900-1) |
-| Warehouse Associate | werner | Suwanee, GA |  | 2026-11-25 | [Apply](https://werner.wd501.myworkdayjobs.com/en-US/werner/job/Suwanee-GA/Warehouse-Associate_JR23899) |
-| Warehouse Associate - 2nd Shift | pbv | Harrisburg, NC |  | 2026-11-25 | [Apply](https://pbv.wd503.myworkdayjobs.com/en-US/external/job/Harrisburg-NC/Warehouse-Associate---2nd-Shift_R-2026-2868) |
-| Warehouse Associate | pbv | Goldsboro, NC |  | 2026-11-25 | [Apply](https://pbv.wd503.myworkdayjobs.com/en-US/external/job/Goldsboro-NC/Warehouse-Associate_R-2026-4874) |
 <!-- JOBS_TABLE_END -->
 
 <details>
