@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>22,578</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>22,622</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 12:18 UTC</sub>
+<sub>Snapshot 2026-11-29 16:19 UTC</sub>
 
 </div>
 
@@ -50,17 +50,17 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 
 ## Open jobs
 
-**22,578 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 12:18 UTC.** Apply links go to the employer's career page or hiring system.
+**22,622 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 16:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Delivery Driver (03114) - 17274 San Carlos Blvd #201 | Domino's | Fort Myers Beach, FL, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164179770) |
+| Delivery Driver (03154) - 537 US Highway 41 Byp N. | Domino's | Venice, FL, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164179663) |
+| Delivery Driver (03826) - 8539 South Tamiami Trail | Domino's | Sarasota, FL, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164180609) |
 | SW: Regional CDL-A Driver – $270 Unload Pay Per Load/ Dollar Tree | 4th Day Trucking | Opelika, AL |  | 2026-11-29 | [Apply](https://4th-day-trucking.breezy.hr/p/0774d07bb44a-sw-regional-cdl-a-driver-270-unload-pay-per-load-dollar-tree) |
 | Local CDL A Truck Driver – Home Daily | 4th Day Trucking | Wilmington, MD |  | 2026-11-29 | [Apply](https://4th-day-trucking.breezy.hr/p/c27dddbb24e0-local-cdl-a-truck-driver-home-daily) |
 | Home Daily Truck Driver Job, Apply Today | 4th Day Trucking | Spotsylvania, VA |  | 2026-11-29 | [Apply](https://4th-day-trucking.breezy.hr/p/6a764513c43a-home-daily-truck-driver-job-apply-today) |
-| Delivery Driver(7150-East Valley) | Domino's | Spokane Valley, WA, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164136409) |
-| Delivery Driver(7143-Deer Park) | Domino's | Deer Park, WA, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164136499) |
-| Delivery Driver(7068-Liberty Lake) | Domino's | Liberty Lake, WA, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164136549) |
 | 2nd Shift Warehouse Cycle Counter | Rheem | Randleman, NC, United States |  | 2026-11-28 | [Apply](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4570) |
 | Warehouse Administrator DISA | Infinisource Consulting Solutions | Fort Meade, MD |  | 2026-11-28 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4044208) |
 | Full time Federal Warehouse Administrator DISA (must have secret clearance) | Infinisource Consulting Solutions | Fort Meade, MD |  | 2026-11-28 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4043680) |
@@ -137,8 +137,8 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Dispatcher | AdaptHealth LLC | Concord, CA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693574) |
 | Shipping Lot Material Handler | Harper Industries, Inc. | Harper, KS |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3392315) |
 | Delivery Driver - 2222 N State St. Greenfield, IN (626) | Big Red Liquors | Greenfield, IN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681730) |
+| Warehouse Utility Associate | Knight Swift Warehousing and Fulfillment | Sandston, VA, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2cd752bf-b0dd-4aa8-b7b2-0e0500220545&ccId=19000101_000001&jobId=566218&lang=en_US&source=CC2) |
 | CDL Fuel Truck Driver – Data Center Construction Project | DELTA360 | TX |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694857) |
-| Warehouse Worker | ADP employer 2372aae0 | Fort McDowell, AZ, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2372aae0-1ac2-439d-9ccc-3966a4b5b073&ccId=19000101_000001&jobId=960634&lang=en_US&source=CC2) |
 | Flatbed Driver | RAS Logistics Inc | East Syracuse, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693502) |
 | Flatbed Driver | RAS Logistics Inc | Painted Post, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693538) |
 | Flatbed Driver | RAS Logistics Inc | Buffalo, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693580) |
@@ -146,13 +146,12 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Delivery Driver | Sherwin-Williams | Concord, NH, United States |  | 2026-11-25 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630083) |
 | Warehouse Technician: Full-Time Seasonal | Sherwin-Williams | Fredericksburg, PA, United States |  | 2026-11-25 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629858) |
 | Group Leader, Warehouse | Hologic | Newark, DE, United States |  | 2026-11-25 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12878) |
+| Material Handler/Forklift Operator | promiserobotics | Phoenix, AZ |  | 2026-11-25 | [Apply](https://jobs.lever.co/promiserobotics/99ae3dab-d184-43fa-bfc1-076616417932) |
 | SEASONAL Warehouse Associate FLEX SHIFT OPTIONS starting at $17/hr | Readerlink Distribution Services | Salem, VA, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/rdscareers/job/oZ79BfwA) |
 | Box Truck Driver - Non CDL | Planet Aid Inc | Milford, MA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693182) |
 | 2nd shift Warehouse Worker | Planet Aid Inc | Oakwood Village, OH |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693232) |
 | Warehouse / Box Truck Driver - Non CDL | Planet Aid Inc | Huntingdon Valley, PA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693238) |
 | Driver - CA Class B License | The Variel of Woodland Hills | Woodland Hills, CA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694161) |
-| Home Delivery Driver | momsmeals | Minneapolis, MN |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/ebdede33-2854-4a66-89f0-25d1b79dc982) |
-| Home Delivery Driver | momsmeals | Napoleon, OH |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/904a4c44-87b0-4bb6-9ce7-1971fc8befbc) |
 | Transportation Logistics Assistant | Pilgrim's | Greeley, CO, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/pilgrims/job/ong9Bfw7) |
 | SHIPPING SUPERVISOR- 3RD SHIFT | JBS USA | Plainwell, MI, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/pilgrims/job/oHb9Bfwm) |
 | Warehouse Position | Nellis Auction New Jersey LLC | Delran, NJ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694315) |
@@ -193,6 +192,7 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Branch Driver I | REXEL | Seattle, WA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000163734839) |
 | Warehouse Route Driver | REXEL | Denver, CO, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/REXEL1/744000163750559) |
 | Warehouse Loader (Part Time) | RedBull | Louisville, KY, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163756200) |
+| Warehouse Supervisor | nordicnaturals | Watsonville, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/nordicnaturals/jobs/4524083009) |
 | Warehouse Logistics Team Lead | nebius | Pennsylvania, United States |  | 2026-11-25 | [Apply](https://careers.nebius.com/?gh_jid=5019636101) |
 | Warehouse Supervisor | PS Logistics | Roanoke, VA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/PSLogistics/744000163739699) |
 | Warehouse Driver - Tacoma | icee | Tacoma, Washington |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/icee/jobs/5494499008) |
