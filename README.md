@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>23,739</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>23,654</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 08:17 UTC</sub>
+<sub>Snapshot 2026-11-30 12:18 UTC</sub>
 
 </div>
 
@@ -50,15 +50,15 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 
 ## Open jobs
 
-**23,739 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 08:17 UTC.** Apply links go to the employer's career page or hiring system.
+**23,654 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 12:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Class A CDL Driver | equipmentsharecom | Columbus, MS |  | 2026-11-30 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8429252) |
 | CDL Truck Driver | agp | Dawson, MN - Soy |  | 2026-11-30 | [Apply](https://agp.wd12.myworkdayjobs.com/en-US/agp_careers/job/Dawson-MN---Soy/CDL-Truck-Driver_R-100569-1) |
 | Senior Driver - Main Campus | msk | New York, NY |  | 2026-11-30 | [Apply](https://msk.wd108.myworkdayjobs.com/en-US/mskcc_careers_primary/job/New-York-NY/Senior-Driver---Main-Campus_103895) |
 | Operator I, Warehouse & Distribution Operations | alcon | Fort Worth, Texas |  | 2026-11-30 | [Apply](https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/Operator-I--Warehouse---Distribution-Operations_R-2026-51053-2) |
-| Full Time Hourly Warehouse Operations Openings (T0594) | Target | 22 Corporate Drive, Lugoff,SC 29078-8767 |  | 2026-11-30 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/22-Corporate-Drive-LugoffSC-29078-8767/Full-Time-Hourly-Warehouse-Operations-Openings--T0594-_R0000447571) |
 | Delivery Driver closing | Domino's | Pierson, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164224009) |
 | Dominos closings delivery driver part time | Domino's | Anthony, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164224128) |
 | Delivery Driver part time closing shift 12-1am | Domino's | Hawthorne, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164223893) |
@@ -105,13 +105,14 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Pharmaceutical Materials Specialist II - Warehouse | lonza | US - Vacaville, CA |  | 2026-11-27 | [Apply](https://lonza.wd3.myworkdayjobs.com/en-US/lonza_careers/job/US---Vacaville-CA/Pharmaceutical-Materials-Specialist-II---Warehouse_R81057) |
 | JB: CDL-A Semi-Local Driver – Good Pay + Multiple Incentives | Accent It | Moreno Valley, CA |  | 2026-11-27 | [Apply](https://accentit.breezy.hr/p/d8377863833b-jb-cdl-a-semi-local-driver-good-pay-multiple-incentives) |
 | JB: CDL-A Regional Driver – Tuesday–Saturday Schedule + $5K BONUS | Accent It | Waxahachie, TX |  | 2026-11-27 | [Apply](https://accentit.breezy.hr/p/bad46f7d1b8d-jb-cdl-a-regional-driver-tuesday-saturday-schedule-5k-bonus) |
-| Full Time Hourly Warehouse Operations Openings (T3888) | Target | 16070 Leeland Rd, Upper Marlboro,MD 20774-8528 |  | 2026-11-27 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/16070-Leeland-Rd-Upper-MarlboroMD-20774-8528/Full-Time-Hourly-Warehouse-Operations-Openings--T3888-_R0000447650) |
 | (USA) .com Shipping Clerk- S2 | Walmart | (USA) CA PERRIS 08799 ECOMM WHSE LOGISTICS |  | 2026-11-26 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-CA-PERRIS-08799-ECOMM-WHSE-LOGISTICS/XMLNAME--USA--com-Shipping-Clerk--S2_R-2707442-2) |
 | Switch Truck / CDL / Forklift Utility - 2nd Shift Warehouse - Altavista, VA | abbott | 4 Locations |  | 2026-11-26 | [Apply](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Virginia---Altavista/Switch-Truck---CDL---Forklift-Utility---2nd-Shift-Warehouse_31161276) |
 | Warehouse Associate - Temp | shi | Piscataway, NJ USA |  | 2026-11-26 | [Apply](https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/Piscataway-NJ-USA/Warehouse-Associate---Temp_JR4141) |
 | Warehouse Operator II | hellmann | Houston |  | 2026-11-26 | [Apply](https://hellmann.wd103.myworkdayjobs.com/en-US/hellmannexternaljobs/job/Houston/Warehouse-Operator-II_R20267427) |
 | Sterilization Shipping Coodinator | bdx | USA GA - Madison |  | 2026-11-26 | [Apply](https://bdx.wd1.myworkdayjobs.com/en-US/external_career_site_usa/job/USA-GA---Madison/Sterilization-Shipping-Coodinator_R-560529) |
 | Transportation Driver | pacs |  |  | 2026-11-26 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/San-Antonio-West-Nursing-and-Rehabilitation/Transportation-Driver_JR191319) |
+| Local Delivery Driver - No Nights, No Weekends! | Republic Electric Co | Osage Beach, MO |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694663) |
+| WAREHOUSE COORDINATOR | A and R Solar SPC | Seattle, WA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695229) |
 | Shipping & Receiving Coordinator | York Design Group | Columbus, OH |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694431) |
 | Lead Driver- Airline Crew Shuttle | Skyhop Global | Portland, OR |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2648516) |
 | CDL Class A Driver -HOME DAILY (Local) - 1st Shift | Franklin Logistics & Development | Chambersburg, PA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695037) |
@@ -144,8 +145,6 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Parts Warehouse and Receiving Person | Performance Utah | Woods Cross, UT |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693869) |
 | Full Time Delivery Driver | Arnold Motor Supply | Ankeny, IA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693106) |
 | NIGHT WAREHOUSE WORKER | BIRITE | BRISBANE, CA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693657) |
-| Sit Down Forklift Operator - Day Shift A | Family of Companies | Oklahoma City, OK, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bc27f6b-3c90-43a1-97b2-d649138efcce&ccId=19000101_000001&jobId=577420&lang=en_US&source=CC2) |
-| Sit Down Forklift Operator - Team B | Family of Companies | Commerce City, CO, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6bc27f6b-3c90-43a1-97b2-d649138efcce&ccId=19000101_000001&jobId=577426&lang=en_US&source=CC2) |
 | Warehouse Associate | Parts Town | Pendergrass, GA, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/encompass-supply-chain-solutions-inc/job/oBl9Bfwq) |
 | Overnight Forklift Operator | Encompass Supply Chain Solutions, Inc. | Lawrenceville, GA, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/encompass-supply-chain-solutions-inc/job/oAl9Bfwp) |
 | Forklift Operator | Parts Town | Pendergrass, GA, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/encompass-supply-chain-solutions-inc/job/osl9Bfwh) |
@@ -167,13 +166,12 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Delivery Driver | Sherwin-Williams | Concord, NH, United States |  | 2026-11-25 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630083) |
 | Warehouse Technician: Full-Time Seasonal | Sherwin-Williams | Fredericksburg, PA, United States |  | 2026-11-25 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2629858) |
 | Group Leader, Warehouse | Hologic | Newark, DE, United States |  | 2026-11-25 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12878) |
+| Material Handler/Forklift Operator | promiserobotics | Phoenix, AZ |  | 2026-11-25 | [Apply](https://jobs.lever.co/promiserobotics/99ae3dab-d184-43fa-bfc1-076616417932) |
 | SEASONAL Warehouse Associate FLEX SHIFT OPTIONS starting at $17/hr | Readerlink Distribution Services | Salem, VA, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/rdscareers/job/oZ79BfwA) |
 | Box Truck Driver - Non CDL | Planet Aid Inc | Milford, MA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693182) |
 | 2nd shift Warehouse Worker | Planet Aid Inc | Oakwood Village, OH |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693232) |
 | Warehouse / Box Truck Driver - Non CDL | Planet Aid Inc | Huntingdon Valley, PA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693238) |
 | Driver - CA Class B License | The Variel of Woodland Hills | Woodland Hills, CA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694161) |
-| Home Delivery Driver | momsmeals | Minneapolis, MN |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/ebdede33-2854-4a66-89f0-25d1b79dc982) |
-| Home Delivery Driver | momsmeals | Napoleon, OH |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/904a4c44-87b0-4bb6-9ce7-1971fc8befbc) |
 | Transportation Logistics Assistant | Pilgrim's | Greeley, CO, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/pilgrims/job/ong9Bfw7) |
 | SHIPPING SUPERVISOR- 3RD SHIFT | JBS USA | Plainwell, MI, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/pilgrims/job/oHb9Bfwm) |
 | Warehouse Position | Nellis Auction New Jersey LLC | Delran, NJ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694315) |
@@ -205,6 +203,8 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | (USA) 2nd Shift Shipping and Receiving Coordinator, Central Fill, Health and We... | Walmart | (USA) AZ LITCHFIELD PARK 02489 WM ON CAMPUS/RX FACILITIES |  | 2026-11-25 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-AZ-LITCHFIELD-PARK-02489-WM-ON-CAMPUSRX-FACILITIES/XMLNAME--USA--2nd-Shift-Shipping-and-Receiving-Coordinator--Central-Fill--Health-and-Wellness-Central-Operations---Health-and-Wellness--B-rotation-_R-2720417) |
 | Shipping Coordinator - MRD Express | twistbioscience | USA - South San Francisco, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/twistbioscience/jobs/8382945) |
 | Shipping Coordinator | twistbioscience | USA - South San Francisco, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/twistbioscience/jobs/8402721) |
+| Shipping Coordinator | twistbioscience | USA - Portland, OR |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/twistbioscience/jobs/8382947) |
+| CDL A Driver | TOMRA | Rochester, NY, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/Tomra/744000163724372) |
 <!-- JOBS_TABLE_END -->
 
 <details>
