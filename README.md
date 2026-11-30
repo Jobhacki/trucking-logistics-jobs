@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>22,748</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>23,200</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 00:19 UTC</sub>
+<sub>Snapshot 2026-11-30 04:18 UTC</sub>
 
 </div>
 
@@ -50,18 +50,20 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 
 ## Open jobs
 
-**22,748 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 00:19 UTC.** Apply links go to the employer's career page or hiring system.
+**23,200 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 04:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Delivery Driver(03825) | Domino's | Punta gorda, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164193159) |
+| Delivery Driver(06342) | Domino's | Denver, CO, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164193179) |
+| (8232) Goleta: Delivery Driver | Domino's | Goleta, CA, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164193449) |
 | Retail Shipping and Receiving Associate | pgatoursuperstore | Minnetonka, MN |  | 2026-11-30 | [Apply](https://pgatoursuperstore.wd12.myworkdayjobs.com/en-US/pgat_ss/job/Minnetonka-MN/Retail-Shipping-and-Receiving-Associate_JR8193) |
 | (USA) Sam's Lift Driver | Walmart | (USA) AZ BUCKEYE 06299 REGIONAL |  | 2026-11-30 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-AZ-BUCKEYE-06299-REGIONAL/XMLNAME--USA--Sam-s-Lift-Driver_R-2723277-1) |
+| Cookie Delivery Driver | insomniacookies | State College PA | $16/hr | 2026-11-29 | [Apply](https://jobs.lever.co/insomniacookies/23008b7c-602f-49a4-af1d-6216970d2910) |
+| Warehouse Logistics Regional Manager | nebius | United States |  | 2026-11-29 | [Apply](https://careers.nebius.com/?gh_jid=5017847101) |
 | Retail Shipping and Receiving Associate | pgatoursuperstore | Orlando, FL |  | 2026-11-29 | [Apply](https://pgatoursuperstore.wd12.myworkdayjobs.com/en-US/pgat_ss/job/Orlando-FL/Retail-Shipping-and-Receiving-Associate_JR8191) |
 | Overnight Forklift Driver Full Time | bjswholesaleclub | Clermont, FL #0199 |  | 2026-11-29 | [Apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/en-US/bjscareers/job/Clermont-FL-0199/Overnight-Forklift-Driver-Full-Time_R263723) |
-| Delivery Driver (05045) -3112 Cleveland Ave Unit 3 | Domino's | Ft. Myers, FL, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164182169) |
-| Delivery Driver (05119) - 8595 College Parkway, Ste 100A | Domino's | Ft. Myers, FL, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164182459) |
-| Delivery Driver (08619) - 2551 Lakewood Ranch Blvd | Domino's | Lakewood Ranch, FL, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164182539) |
 | SW: Regional CDL-A Driver – $270 Unload Pay Per Load/ Dollar Tree | 4th Day Trucking | Opelika, AL |  | 2026-11-29 | [Apply](https://4th-day-trucking.breezy.hr/p/0774d07bb44a-sw-regional-cdl-a-driver-270-unload-pay-per-load-dollar-tree) |
 | Local CDL A Truck Driver – Home Daily | 4th Day Trucking | Wilmington, MD |  | 2026-11-29 | [Apply](https://4th-day-trucking.breezy.hr/p/c27dddbb24e0-local-cdl-a-truck-driver-home-daily) |
 | Home Daily Truck Driver Job, Apply Today | 4th Day Trucking | Spotsylvania, VA |  | 2026-11-29 | [Apply](https://4th-day-trucking.breezy.hr/p/6a764513c43a-home-daily-truck-driver-job-apply-today) |
@@ -107,6 +109,7 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Warehouse Operator II | hellmann | Houston |  | 2026-11-26 | [Apply](https://hellmann.wd103.myworkdayjobs.com/en-US/hellmannexternaljobs/job/Houston/Warehouse-Operator-II_R20267427) |
 | Sterilization Shipping Coodinator | bdx | USA GA - Madison |  | 2026-11-26 | [Apply](https://bdx.wd1.myworkdayjobs.com/en-US/external_career_site_usa/job/USA-GA---Madison/Sterilization-Shipping-Coodinator_R-560529) |
 | Transportation Driver | pacs |  |  | 2026-11-26 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/San-Antonio-West-Nursing-and-Rehabilitation/Transportation-Driver_JR191319) |
+| Lead Driver- Airline Crew Shuttle | Skyhop Global | Portland, OR |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2648516) |
 | CDL Class A Driver -HOME DAILY (Local) - 1st Shift | Franklin Logistics & Development | Chambersburg, PA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695037) |
 | CDL Van Driver- Home Daily (Local)- 2nd Shift | Franklin Logistics & Development | Chambersburg, PA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695043) |
 | General Laborer - Warehouse Associate | Franklin Logistics & Development | Chambersburg, PA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695046) |
@@ -148,8 +151,6 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Warehouse Technician (Driving) | AdaptHealth LLC | Lorton, VA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587967) |
 | Medical Equipment Delivery Driver | AdaptHealth LLC | Silt, CO |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693196) |
 | Dispatcher | AdaptHealth LLC | Concord, CA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693574) |
-| Haul Driver CDL-A | Black Hills Trucking LLC | Dickinson, ND, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5311bca8-9ee9-4069-a3bb-a7a23204bb4b&ccId=19000101_000001&jobId=640204&lang=en_US&source=CC2) |
-| Crude Haul Driver CDL-A | Black Hills Trucking LLC | Dickinson, ND, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5311bca8-9ee9-4069-a3bb-a7a23204bb4b&ccId=19000101_000001&jobId=640206&lang=en_US&source=CC2) |
 | Shipping Lot Material Handler | Harper Industries, Inc. | Harper, KS |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3392315) |
 | Delivery Driver - 2222 N State St. Greenfield, IN (626) | Big Red Liquors | Greenfield, IN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681730) |
 | CDL Fuel Truck Driver – Data Center Construction Project | DELTA360 | TX |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694857) |
@@ -171,7 +172,6 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Experienced CDL-A Driver – Small Company Opportunity | ASB Freight Co. | Atlanta, GA |  | 2026-11-25 | [Apply](https://asb-freight-co.breezy.hr/p/3cc4bf4602bf-experienced-cdl-a-driver-small-company-opportunity) |
 | CDL-A Regional Reefer Driver – Dedicated Account – Home Weekly | ASB Freight Co. | Grand Junction, CO |  | 2026-11-25 | [Apply](https://asb-freight-co.breezy.hr/p/6da62a6871cf-cdl-a-regional-reefer-driver-dedicated-account-home-weekly) |
 | CDL-A Company Truck Driver – Small Carrier Opportunity | ASB Freight Co. | Kansas City, MO |  | 2026-11-25 | [Apply](https://asb-freight-co.breezy.hr/p/b6bdf929bd2a-cdl-a-company-truck-driver-small-carrier-opportunity) |
-| Warehouse Operations Supervisor - 1st Shift | disher | Lockbourne, Ohio |  | 2026-11-25 | [Apply](https://jobs.lever.co/disher/71d4e826-e6a1-420f-8fdc-fa600b543937) |
 | Driver Regional | VeoliaEnvironnementSA | Port Arthur, TX, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163767139) |
 | Parts Driver Audi Nashville | SonicAutomotive | Brentwood, TN, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/SonicAutomotive/744000163764239) |
 | Box Truck Delivery Driver | CornerstoneBuildingBrandsCareers | Nampa, ID, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017099156) |
