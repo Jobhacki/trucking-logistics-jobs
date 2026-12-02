@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>20,558</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>20,719</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 04:18 UTC</sub>
+<sub>Snapshot 2026-12-02 08:18 UTC</sub>
 
 </div>
 
@@ -50,7 +50,7 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 
 ## Open jobs
 
-**20,558 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 04:18 UTC.** Apply links go to the employer's career page or hiring system.
+**20,719 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 08:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
@@ -58,17 +58,14 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Delivery Driver(06388) - 327 N Hillside | Domino's | Wichita, KS, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164671749) |
 | Delivery Driver(05832) - 7449 Airport Blvd | Domino's | Mobile, AL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164671081) |
 | Delivery Driver(09373) | Domino's | San Antonio, TX, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164671879) |
+| Warehouse Worker | Knight Swift Warehousing and Fulfillment | Forney, TX, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2cd752bf-b0dd-4aa8-b7b2-0e0500220545&ccId=19000101_000001&jobId=569667&lang=en_US&source=CC2) |
+| RI - Warehouse Associate / Driver - Coventry, RI | sunsrce | Coventry, RI 02816 |  | 2026-12-01 | [Apply](https://jobs.lever.co/sunsrce/4a980dea-2d4e-4cea-9563-c3f8886aae43) |
+| Counter Sales/ Warehouse Associate | sunsrce | Garland, TX 75041 |  | 2026-12-01 | [Apply](https://jobs.lever.co/sunsrce/3888b34f-e2ea-48d3-8b07-5787695010a5) |
 | SW: CDL-A Local KROGER Driver – Hourly Pay + Stop Pay + 2 Days Off! | Accent It | Tolleson, AZ |  | 2026-12-01 | [Apply](https://accentit.breezy.hr/p/9ab860b27ab3-sw-cdl-a-local-kroger-driver-hourly-pay-stop-pay-2-days-off) |
 | SW: CDL-A Local Driver – Hourly Pay + Mileage + Stop Pay | Accent It | Mesa, AZ |  | 2026-12-01 | [Apply](https://accentit.breezy.hr/p/8a4b2bb362d5-sw-cdl-a-local-driver-hourly-pay-mileage-stop-pay) |
 | SW: Experienced CDL-A Truck Driver – East Valley Routes + Weekly Pay | 4th Day Trucking | Chandler, AZ |  | 2026-12-01 | [Apply](https://4th-day-trucking.breezy.hr/p/ba4aa21d0a6a-sw-experienced-cdl-a-truck-driver-east-valley-routes-weekly-pay) |
 | SW: CDL-A Local Driver – $18/ hours + 2 DAYS OFF + STOP PAY / KROGER | 4th Day Trucking | Tolleson, AZ |  | 2026-12-01 | [Apply](https://4th-day-trucking.breezy.hr/p/6d70ac4b3422-sw-cdl-a-local-driver-18-hours-2-days-off-stop-pay-kroger) |
 | SW: CDL-A Local Driver – $15 Stop Pay + Weekends Off | 4th Day Trucking | Mesa, AZ |  | 2026-12-01 | [Apply](https://4th-day-trucking.breezy.hr/p/620df791e162-sw-cdl-a-local-driver-15-stop-pay-weekends-off) |
-| Courier (Part Time) | Bank of New Hampshire | Gilford, NH, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=273c147d-87a6-4418-acad-476a70992e76&ccId=19000101_000001&jobId=553423&lang=en_US&source=CC2) |
-| Catering Delivery Driver | HUNGRY Marketplace | Los Angeles, California, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/795780ED03) |
-| Catering Delivery Driver | HUNGRY Marketplace | Philadelphia, Pennsylvania, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/BCE657D570) |
-| CDL Driver - Delivery Driver | richards-supply | Wilmington, NC |  | 2026-12-01 | [Apply](https://jobs.lever.co/richards-supply/217f3455-aa32-415d-9bec-6dc6dd01e73b) |
-| Truck Delivery Driver | premiertruck | South Dallas, TX |  | 2026-12-01 | [Apply](https://jobs.lever.co/premiertruck/7b509eea-3cd3-4b17-a7af-18c3710b9453) |
-| Parts Warehouse | premiertruck | South Dallas, TX |  | 2026-12-01 | [Apply](https://jobs.lever.co/premiertruck/73d252bc-7179-4951-8d22-9a18a05dcdbb) |
 | Fuel Delivery Driver- Class B CDL, Hazmat and Tanker Endorsement | Tiger Fuel Company | Charlottesville, VA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702382) |
 | Senior Logistics Specialist | maravailifesciences | Jupiter, FL |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/maravailifesciences/jobs/4758129005?gh_jid=4758129005) |
 | Route Delivery Driver | icee | Richmond, VA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/icee/jobs/5498308008) |
@@ -113,6 +110,10 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Warehouse Worker | AlphabeInsightInc | Dayton, OH, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164590854) |
 | Warehouse Manager | City of New York | Brooklyn, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148636) |
 | Warehouse Agent | Expeditors | Salt Lake City, UT, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000164423729) |
+| Route Driver - Hazmat Endorsement Required | Keller Group, LLC | Raleigh, NC |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696380) |
+| Meals on Wheels Delivery Driver | DuPage Senior Citizens Council | Lombard, IL |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1993710) |
+| Dockworker/Forklift Operator (Part Time) | Diamond Line Delivery Systems Inc | Portland, OR |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697677) |
+| Driver | Costa Farms - Come Grow With Us! | Apopka, FL |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696501) |
 | HVAC/R Dispatcher | Ace Service Company | Needham, MA, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/pt-holdings/job/ocR9Bfwx) |
 | Warehouse Lead | rab | Orlando, FL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/rab/jobs/8430738) |
 | CDL Driver - Live Haul Home Daily! | Pilgrim's | Mayfield, KY, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/jbs/job/oVG9Bfw5) |
@@ -139,7 +140,6 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Glass & Mirror Warehouse Associate | constructionresources | 210 Rio Circle, Decatur, GA, 30030 |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/constructionresources/jobs/5496992008) |
 | Lot Driver I - ADESA Tampa | carvana | Tampa, FL |  | 2026-11-30 | [Apply](https://www.carvana.com/careers/apply?gh_jid=8430833) |
 | Driver /Full-Time /8am - 4:30pm | bethesdahealthgroup | Bethesda Gardens |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/bethesdahealthgroup/jobs/4526696009) |
-| LED Truck Driver | Bonedry | Indianapolis, Indiana |  | 2026-11-30 | [Apply](https://jobs.lever.co/bonedry/1b4e8c9f-a9d1-493d-89c4-8b61c3ee3879) |
 | E-Scooter Delivery Driver | operationscareers | Santa Monica, California, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/operationscareers/jobs/6273970004) |
 | Sr. Prototype Driver, Vehicle Test | lucidmotors | Newark, CA |  | 2026-11-30 | [Apply](https://lucidmotors.com/careers/search/5297202007?gh_jid=5297202007) |
 | Warehouse Team Lead - PM Shift | itslogisticsllc | Sparks, Nevada, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/itslogisticsllc/jobs/5496627008) |
@@ -184,6 +184,8 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Pump Truck Driver/Operator ( CDL A/B) Night Shift | Wind River Environmental LLC | Stanley, NC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695590) |
 | Delivery Driver | cssmerge | Orange County, CA |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8865694002) |
 | BestDrive Non-CDL Delivery Driver | Continental | St. Louis, MO, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/Continental/744000164075939) |
+| Forklift Operator (Day shift; Mon-Thurs) | FILTERBUY, INC | Ogden, UT |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693377) |
+| Route Assistant w/ Class A CDL | Silver Eagle Houston | Conroe, TX |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693422) |
 | Branch Driver/Warehouse Associate | Air Hydro Power | Tuscaloosa, AL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694725) |
 | Warehouse Lead | F & S Produce Company Inc | Conley, GA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687192) |
 | Temporary - Warehouse | Mindray North America | Mahwah, NJ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693338) |
@@ -203,8 +205,6 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Warehouse Operator / Weekend | Gehl Foods LLC | Germantown, WI |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690464) |
 | Driver | United Ag & Turf, NE | South Royalton, VT |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692013) |
 | Driver | United Ag & Turf, NE | Greenwich, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691785) |
-| Warehouse Worker | Hawkins Inc | Minneapolis, MN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693336) |
-| Delivery Driver | Hawkins Inc | Sulphur, LA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694517) |
 <!-- JOBS_TABLE_END -->
 
 <details>
