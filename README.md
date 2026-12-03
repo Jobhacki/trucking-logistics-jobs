@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>21,084</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>21,470</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 04:19 UTC</sub>
+<sub>Snapshot 2026-12-03 08:19 UTC</sub>
 
 </div>
 
@@ -50,19 +50,24 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 
 ## Open jobs
 
-**21,084 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 04:19 UTC.** Apply links go to the employer's career page or hiring system.
+**21,470 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 08:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Courier | TOTE Maritime Alaska | Kenai, AK, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=90e1ab88-5383-4d81-a4a9-244037c6f896&ccId=19000101_000001&jobId=579070&lang=en_US&source=CC2) |
 | Security Dispatcher | WestgateResorts | Las Vegas, NV, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/WestgateResorts/744000164918739) |
-| Warehouse and Parts Driver | sila | Sterling, VA |  | 2026-12-03 | [Apply](https://jobs.lever.co/sila/ca4c8edc-30df-416f-9ba1-5e9159026e94) |
 | Logistics Coordinator | SBT Global | Cerritos, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017205546) |
 | Shuttle Driver | mattelinc | El Segundo, CALIFORNIA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/mattelinc/744000164918799) |
 | Delivery Driver - Domino's Pizza! Olive Branch, MS | Domino's | Olive Branch, MS, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164919449) |
 | Delivery Driver(01644) 1208 S Elliot | Domino's | Montville, CT, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164919579) |
 | Delivery Driver(04953) - 3201 State Route 27 | Domino's | Franklin Park, NJ, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164919709) |
 | Engineering Manager - Warehouse | Supabase | Remote, Global |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba) |
+| Bus Driver - Part Time | YMCA of Southwest Florida | Arcadia |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703647) |
+| Delivery Driver Medical Equipment | Avenue Mori Medical Equipment Inc | WEST VALLEY, UT |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701814) |
+| Hostler (Class A CDL) | TOTE Maritime Alaska | Anchorage, AK, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=90e1ab88-5383-4d81-a4a9-244037c6f896&ccId=19000101_000001&jobId=579029&lang=en_US&source=CC2) |
+| Warehouse/Driver (Non Texas) | ADP employer 8c4c2eca | Newbern, TN, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8c4c2eca-2ecf-4f7c-ad2a-56e2cdac636b&ccId=19000101_000001&jobId=598973&lang=en_US&source=CC2) |
+| Warehouse Lead | 1 Resource Group | Baytown, Texas, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/EC650C282C) |
 | Shipping & Receiving Associate | Wittenbach Business Systems, LLC | Hunt Valley, MD |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703731) |
 | Driver | Cedarhurst | Alpharetta, GA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705534) |
 | Heavy Equipment CDL Driver | equipmentsharecom | Oshkosh, WI |  | 2026-12-02 | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8434368) |
@@ -132,13 +137,15 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Dispatch Coordinator | Jobs for Humanity | Los Angeles, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164778959) |
 | WAREHOUSE SUPERVISOR | City of New York | Brooklyn, NY, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180026) |
 | Warehouse Worker | AlphabeInsightInc | Cincinnati, OH, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164746859) |
+| Flatbed/Rollback Driver Position at Car Dealership | Vantage Auto | Moonachie, NJ |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1488991) |
+| Driver | Phoenix Senior Living | Opelika, AL |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700216) |
+| Warehouse Manager - Deep Eddy Vodka | ADP employer 8d2a0f70 | Buda, TX, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d2a0f70-fce2-4884-8e67-b54237b33e87&ccId=19000101_000001&jobId=614900&lang=en_US&source=CC2) |
+| Warehouse/Driver (Non Texas) | ADP employer 8c4c2eca | Greensboro, NC, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8c4c2eca-2ecf-4f7c-ad2a-56e2cdac636b&ccId=19000101_000001&jobId=598954&lang=en_US&source=CC2) |
 | Warehouse Position | Cret LLC - Series 2012-2 | Las Vegas, NV |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4659152) |
 | Delivery Driver | HOM Furniture, Inc. | Rochester, MN |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695452) |
 | Warehouse Associate I | HOM Furniture, Inc. | Anoka, MN |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696400) |
 | Warehouse Worker -1st Shift | Meyer Distributing | Golden Valley, AZ |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701863) |
 | Warehouse Operator and Back Up Driver | Meyer Distributing | Denver, CO |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4669580) |
-| Campus Safety Dispatcher | University of Mount Saint Vincent | The Bronx, New York, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/1086B23D06) |
-| Vault Technician/Driver | terrascend | Boonton, NJ | $21/hr | 2026-12-01 | [Apply](https://jobs.lever.co/terrascend/277d58fe-26cc-400a-ad3b-e6d07acbc1a2) |
 | Warehouse Logistics Associate - Shipping, Receiving & Inventory | NEFCO | Ashland, VA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699454) |
 | Warehouse Logistics Associate - Shipping, Receiving & Inventory | NEFCO | New Albany, OH |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699455) |
 | Warehouse Associate- (First Shift) | L2 Brands | Hanover, PA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699810) |
@@ -149,8 +156,7 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Warehouse Associate I - 2nd Shift | Rheem | Kimberly, WI, United States |  | 2026-12-01 | [Apply](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4639) |
 | Delivery Driver II | Sherwin-Williams | Fort Worth, TX, United States |  | 2026-12-01 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630360) |
 | Delivery Driver II | Sherwin-Williams | Savannah, GA, United States |  | 2026-12-01 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630337) |
-| RI - Warehouse Associate / Driver - Coventry, RI | sunsrce | Coventry, RI 02816 |  | 2026-12-01 | [Apply](https://jobs.lever.co/sunsrce/4a980dea-2d4e-4cea-9563-c3f8886aae43) |
-| Counter Sales/ Warehouse Associate | sunsrce | Garland, TX 75041 |  | 2026-12-01 | [Apply](https://jobs.lever.co/sunsrce/3888b34f-e2ea-48d3-8b07-5787695010a5) |
+| Warehouse Technician - Greater Milwaukee | windownation | Milwaukee, WI | $23/hr | 2026-12-01 | [Apply](https://jobs.lever.co/windownation/f6134248-ce75-47c9-861b-c8c3db74732f) |
 | SW: CDL-A Local KROGER Driver – Hourly Pay + Stop Pay + 2 Days Off! | Accent It | Tolleson, AZ |  | 2026-12-01 | [Apply](https://accentit.breezy.hr/p/9ab860b27ab3-sw-cdl-a-local-kroger-driver-hourly-pay-stop-pay-2-days-off) |
 | SW: CDL-A Local Driver – Hourly Pay + Mileage + Stop Pay | Accent It | Mesa, AZ |  | 2026-12-01 | [Apply](https://accentit.breezy.hr/p/8a4b2bb362d5-sw-cdl-a-local-driver-hourly-pay-mileage-stop-pay) |
 | Fuel Delivery Driver- Class B CDL, Hazmat and Tanker Endorsement | Tiger Fuel Company | Charlottesville, VA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702382) |
@@ -181,11 +187,16 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Driver Regional | VeoliaEnvironnementSA | Menomonee Falls, WI, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164560500) |
 | Warehouse Driver (CDL) | WestgateResorts | Orlando, FL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/WestgateResorts/744000164569860) |
 | CDL A Driver | TOMRA | Rutland, VT, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Tomra/744000164572015) |
+| Driver - Company Car Provided Pahrump, Nevada | tsmg | Pahrump, NV | $15-18/hr | 2026-12-01 | [Apply](https://jobs.lever.co/tsmg/417ddc5e-4662-40d3-8c48-bdff2567d853) |
+| Driver - Company Car Provided Las Vegas, Nevada | tsmg | Las Vegas, NV | $15-18/hr | 2026-12-01 | [Apply](https://jobs.lever.co/tsmg/09ca36c6-1251-4984-90f2-f681b8c87475) |
+| Driver - Company Car Provided Henderson, Nevada | tsmg | Henderson, NV | $15-18/hr | 2026-12-01 | [Apply](https://jobs.lever.co/tsmg/db4100c1-6e8d-4363-9e62-0b0c52f1d518) |
 | Environmental Driver Specialist CDLA | Enviri | Chandler, AZ, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/EnviriCorporation/744000164585256) |
 | Environmental Driver Specialist CDLB | Enviri | Fairburn, GA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/EnviriCorporation/744000164591609) |
 | Warehouse Worker | AlphabeInsightInc | Dayton, OH, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164590854) |
 | Warehouse Manager | City of New York | Brooklyn, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148636) |
 | Warehouse Agent | Expeditors | Salt Lake City, UT, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000164423729) |
+| Class A CDL Driver-No Weekends! | A.F.S., INC | Ashland, VA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696923) |
+| Dispatcher MVO | Unica Enterprises LLC | Fort Bliss, TX |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697225) |
 | Dispatcher | J.D. Heiskell & Companies | Amarillo, TX |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698314) |
 | Warehouse Operator Tire Specialist | Meyer Distributing | Jasper, IN |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696312) |
 | Warehouse Associate- 2nd Shift | L2 Brands | Hanover, PA |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698272) |
@@ -194,17 +205,6 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | CDL Delivery Driver | Hammond Lumber Company | Portland, ME |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696748) |
 | Route Driver - Hazmat Endorsement Required | Keller Group, LLC | Raleigh, NC |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696380) |
 | Meals on Wheels Delivery Driver | DuPage Senior Citizens Council | Lombard, IL |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/1993710) |
-| Dockworker/Forklift Operator (Part Time) | Diamond Line Delivery Systems Inc | Portland, OR |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697677) |
-| Driver | Costa Farms - Come Grow With Us! | Apopka, FL |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696501) |
-| HVAC/R Dispatcher | Ace Service Company | Needham, MA, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/pt-holdings/job/ocR9Bfwx) |
-| Warehouse Lead | rab | Orlando, FL |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/rab/jobs/8430738) |
-| CDL Driver - Live Haul Home Daily! | Pilgrim's | Mayfield, KY, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/jbs/job/oVG9Bfw5) |
-| SHIPPING COORDINATOR | JBS USA | Greeley, CO, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/jbs/job/oiL9Bfwx) |
-| SHIPPING MANAGER I | JBS USA | Booneville, MS, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/jbs/job/ooJ9BfwB) |
-| DRIVER MANAGER | JBS Carriers, Inc. | Cactus, TX, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/jbs/job/oaH9Bfwl) |
-| Shipping & Receiving Clerk | Ralliant | Fairport, NY, United States |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11422) |
-| Warehouse Associate I | Rheem | West Allis, WI, United States |  | 2026-11-30 | [Apply](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4636) |
-| DWU - CESC - Advanced Warehouse Operator Team Associate - 3rd Shift | Cummins | Columbus, IN, United States |  | 2026-11-30 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441765) |
 <!-- JOBS_TABLE_END -->
 
 <details>
