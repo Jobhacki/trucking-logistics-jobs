@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>21,708</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>21,374</h3><sub>open trucking and logistics jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-04 08:19 UTC</sub>
+<sub>Snapshot 2026-12-04 12:20 UTC</sub>
 
 </div>
 
@@ -50,7 +50,7 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 
 ## Open jobs
 
-**21,708 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 08:19 UTC.** Apply links go to the employer's career page or hiring system.
+**21,374 open trucking and logistics jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 12:20 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
@@ -61,10 +61,21 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Domino's Delivery Driver (5629) | Domino's | Lexington, SC, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165144409) |
 | Domino's Delivery Driver (5601) | Domino's | Columbia, SC, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000165144549) |
 | Warehouse Pickers | AlphabeInsightInc | Houston, TX, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000165163579) |
+| Communication Dispatcher I - Evening Shift | Commonwealth of Massachusetts | Chelsea, MA, US |  | 2026-12-03 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008A7&lang=en) |
+| Senior Warehouse Clerk | AAR | Jacksonville, FL, US |  | 2026-12-03 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=19081&lang=en) |
+| Warehouse Associate - 2nd Shift | Emerson Electric | Southaven, MS, United States |  | 2026-12-03 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014966) |
+| Shipping and Receiving Coordinator | Emerson Electric | Rainsville, AL, United States |  | 2026-12-03 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014377) |
+| Forklift Operator | Worthington Enterprises | Closter, NJ, United States |  | 2026-12-03 | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43475) |
+| Delivery Driver - DOT | Sherwin-Williams | Green Brook Township, NJ, United States |  | 2026-12-03 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630591) |
+| Delivery Driver - DOT | Sherwin-Williams | Sarasota, FL, United States |  | 2026-12-03 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630570) |
+| Delivery Driver | Sherwin-Williams | West Fargo, ND, United States |  | 2026-12-03 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630568) |
+| Oversized Load Truck Driver | NOV | Houston, TX, United States |  | 2026-12-03 | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46297) |
+| Warehouse Journeyperson | Sundt | Box Springs, GA, United States |  | 2026-12-03 | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12029) |
+| Forklift Driver (3rd-Shift) Appling, GA. | Club Car | Appling, GA, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b279ef4-70b5-43b5-9b1c-ebf799fd2e4c&ccId=19000101_000001&jobId=954815&lang=en_US&source=CC2) |
+| 1st shift Forklift Operator/Order Picker Mon-Fri 7am-3:30pm | Drive Medical | Palmetto, GA, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&ccId=19000101_000001&jobId=963527&lang=en_US&source=CC2) |
 | ROUTE DRIVER | S&S Firestone, Inc. | Tulsa, OK |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709229) |
 | Van Driver (Part Time/Mon-Fri 1p-5p) | Cazenovia Recovery Systems Inc | Buffalo, NY |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3791888) |
 | Parts Driver | Kunes Auto | East Moline, IL |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696901) |
-| Driver - Contract | Commonwealth Fusion Systems | Devens, MA | $28-36/hr | 2026-12-03 | [Apply](https://jobs.lever.co/cfsenergy/b6cfbad6-4147-48ff-a39f-bcaa6ea794e3) |
 | Delivery Driver Helper | Summit Beverage | Kalispell, MT |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707762) |
 | Delivery Driver | Farmers Home Furniture | SANDERSVILLE, GA |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4708121) |
 | Delivery Driver | Farmers Home Furniture | LOUDON, TN |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696517) |
@@ -117,16 +128,16 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Warehouse Manager - Oklahoma City | renuity | Oklahoma City, OK |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/renuity/74ed3de8-4581-478c-9ebc-4f6453f14fe8) |
 | Receiving Warehouse Clerk | BoydGaming | Mulvane, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/BoydGaming/3743990017216836) |
 | Warehouse & Inventory Control Engineer | altentechnologyusa | Ironton, Ohio, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5316017007) |
-| Delivery Driver I | Sherwin-Williams | Melbourne, FL, United States |  | 2026-12-03 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630529) |
 | Security Dispatcher | WestgateResorts | Las Vegas, NV, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/WestgateResorts/744000164918739) |
 | Logistics Coordinator | SBT Global | Cerritos, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017205546) |
 | Shuttle Driver | mattelinc | El Segundo, CALIFORNIA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/mattelinc/744000164918799) |
 | Engineering Manager - Warehouse | Supabase | Remote, Global |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba) |
+| Warehouse Associate | Hood Distribution | Lebanon, IN, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/hoodindustries/job/ojiaBfw6) |
+| Part-Time Runner (CDL) | Miller Transportation Group | Cinnaminson, New Jersey, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/28D263AC25) |
+| Part-Time Runner (CDL) | Miller Transportation Group | Hasbrouck Heights, New Jersey, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/0FCA8B9657) |
 | Part-time Vehicle Transport Driver | Americas Auto Auction Austin Inc | Buda, TX |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704915) |
 | Warehouse Material Handler - Weekend Fri-Sunday | Nellis Auction New Jersey LLC | Delran, NJ |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705601) |
 | Local CDL- A or B Driver | ADMAR SUPPLY CO INC | McKees Rocks, PA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704615) |
-| Warehouse Associate | Jacuzzi Group | Phoenix, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/2872AADECB) |
-| Warehouse and Logistics Manager | item America | Greenwood, South Carolina, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/BE648B8573) |
 | Delivery Driver Helper | Summit Beverage | Butte, MT |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704565) |
 | Night Warehouse Order Selector - Full and Part-Time Available | Summit Beverage | Missoula, MT |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706510) |
 | Warehouse Associate | CareMetx | Brooks, KY |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704715) |
@@ -136,8 +147,6 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Inventory and Logistics Specialist II | Redwire Defense Tech | Huntsville, AL, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/edgeautonomy-careers/job/oIzaBfwM) |
 | Shipping and Receiving Clerk | Howmet Aerospace | Mauston, WI, United States |  | 2026-12-02 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120651) |
 | Warehouse Coordinator - Level III - 2nd shift | Cummins | Ladson, SC, United States |  | 2026-12-02 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443143) |
-| Delivery Driver II | Sherwin-Williams | Charlotte, NC, United States |  | 2026-12-02 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630461) |
-| Delivery Driver II | Sherwin-Williams | Chula Vista, CA, United States |  | 2026-12-02 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630456) |
 | Class A Truck Driver - Local - FLEX Schedule | Allen Distribution | Independence, MO |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704352) |
 | Forklift Operator - 1st Shift - 6:00am - 2:30pm, Mon - Fri | Allen Distribution | Sumner, WA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4585446) |
 | Bus Driver - Part Time | YMCA of Southwest Florida | Arcadia |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703647) |
@@ -166,6 +175,7 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Overnight Shipping Specialist (Weekends) | strivepharmacy | Gilbert, Arizona |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/strivepharmacy/jobs/5313759007) |
 | Material Handler / Driver (Overnight Weekdays) | strivepharmacy | Gilbert, AZ |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/strivepharmacy/jobs/5313751007) |
 | Shipping Specialist II | senrasystems | Cypress, California, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/senrasystems/jobs/5498526008) |
+| Home Delivery Driver | momsmeals | Lexington, KY |  | 2026-12-02 | [Apply](https://jobs.lever.co/momsmeals/eea9f1e9-e030-4c7b-9fac-91bddbf017d7) |
 | CDL Class B Driver | oldcastlebuildingenvelope | Houston, TX |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/oldcastlebuildingenvelope/jobs/4530781009) |
 | Delivery Driver - Oakland | NABIS | Oakland, California |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/nabis/jobs/6278340004) |
 | Logistics Operations Management (Control Tower) - Bilingual (English/Korean) | Woongjin | Santa Ana, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/WJCompany/744000164866385) |
@@ -195,16 +205,6 @@ Looking for work as a driver, warehouse worker, or logistics professional? This 
 | Lead IC – Driver Development & High-Speed Transceiver Test Automation | Coherent | Santa Clara, CA, United States |  | 2026-12-02 | [Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016417) |
 | Semi Truck Driver | NOV | Odessa, TX, United States |  | 2026-12-02 | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46229) |
 | Dispatch Coordinator | Jobs for Humanity | Los Angeles, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164778959) |
-| WAREHOUSE SUPERVISOR | City of New York | Brooklyn, NY, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180026) |
-| Warehouse Worker | AlphabeInsightInc | Cincinnati, OH, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164746859) |
-| FULL-TIME DRIVER/PRESSER $18/hr starting wage | Best Cleaners | BERLIN, CT |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699978) |
-| Flex-Time CDL-A Truck Drivers – 1st Shift / Home Daily / Employee-Owned | Inontime | Greer, SC |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3201762) |
-| Shipping and Receiving Coordinator - 1st Shift (8:00 AM - 4:30 PM) | GFF Career Page | Manteno, IL |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700635) |
-| Shipping & Receiving Team Lead - 2nd Shift | TOLEDO TOOL AND DIE CO | Pioneer, OH |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701834) |
-| Forklift Operator | AbiMar Foods | Abilene, TX |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701011) |
-| Warehouse Associate I | DEX Imaging | Charlotte, NC, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/deximaging/job/oAB9BfwF) |
-| Box Truck Driver | Zolman Tire Inc | South Bend, IN |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3137767) |
-| Local CDL Class A Driver | Inland Northwest Precast | Newman Lake, WA |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701250) |
 <!-- JOBS_TABLE_END -->
 
 <details>
